@@ -1,0 +1,724 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio | Nizma aunillah</title>
+
+  <meta name="description" content="Personal portfolio Nizma aunillah  - Junior Fullstack Developer.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- Supabase -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="site-header">
+  <div class="container">
+
+    <nav class="navbar" aria-label="Navigasi utama">
+
+      <a href="#hero" class="brand">
+        Nizma Aunillah 
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+
+        <button
+          id="theme-toggle"
+          class="theme-toggle-btn"
+          type="button"
+          aria-label="Ganti tema"
+        >
+          <i id="theme-icon" class="fa-solid fa-moon"></i>
+        </button>
+
+        <button
+          id="mobile-toggle"
+          class="mobile-toggle"
+          type="button"
+          aria-label="Buka menu"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars"></i>
+        </button>
+
+      </div>
+
+    </nav>
+
+  </div>
+</header>
+
+
+<main>
+
+<!-- ================= HERO ================= -->
+
+<section id="hero">
+
+  <div class="container">
+
+    <div class="grid-2">
+
+      <div class="hero-content">
+
+        <p class="hero-label">
+          <i class="fa-solid fa-circle"></i>
+          Welcome to my portfolio
+        </p>
+
+        <h1>
+          Hi, I'm Nizma Aunillah.
+          <br>
+          <span>Junior Fullstack Developer.</span>
+        </h1>
+
+        <p>
+          Saya mahasiswa Sistem Informasi yang memiliki
+          ketertarikan dalam pengembangan website,
+          teknologi digital, dan pengelolaan database.
+          Saya senang mempelajari hal baru serta
+          mengembangkan solusi melalui teknologi.
+        </p>
+
+        <div class="hero-actions">
+
+          <a href="#projects" class="btn">
+            Explore My Work
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+
+          <a href="#contact" class="btn-link">
+            Let's Talk
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+        </div>
+
+        <div class="hero-social">
+
+          <span>Find me on</span>
+
+          <a href="https://github.com/username" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <i class="fa-brands fa-github"></i>
+          </a>
+
+          <a href="https://instagram.com/username" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+          <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+            <i class="fa-brands fa-whatsapp"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div class="hero-image">
+
+        <div class="portrait-wrapper">
+
+          <img
+            src="assets/img/nizma.jpeg"
+            alt="Foto profil nizma"
+            class="portrait-img"
+            width="350"
+            height="440"
+            loading="eager"
+          >
+
+          <div class="floating-card">
+            <i class="fa-solid fa-code"></i>
+            <div>
+              <strong>Web Developer</strong>
+              <small>Learning & Growing</small>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section id="about">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-number">01 / ABOUT ME</span>
+      <h2>Get to Know Me</h2>
+      <p>
+        Mengenal lebih jauh tentang perjalanan dan
+        ketertarikan saya di dunia teknologi.
+      </p>
+    </div>
+
+    <div class="grid-2">
+
+      <div class="about-description">
+
+        <p>
+          Saya adalah mahasiswa Program Studi Sistem Informasi.
+          Minat saya berakar pada titik temu antara proses bisnis
+          dan rekayasa perangkat lunak modern.
+        </p>
+
+        <p>
+          Melalui program EKSIS, saya mempelajari pengembangan
+          website mulai dari struktur HTML5, desain responsif
+          menggunakan CSS, interaksi dengan JavaScript,
+          hingga pengelolaan database menggunakan Supabase.
+        </p>
+
+        <p>
+          Saya percaya bahwa proses belajar, konsistensi,
+          dan pengalaman mengerjakan proyek merupakan
+          bagian penting untuk berkembang menjadi developer
+          yang lebih baik.
+        </p>
+
+      </div>
+
+
+      <div class="about-information">
+
+        <div class="info-item">
+          <span>Program Studi</span>
+          <strong>Sistem Informasi</strong>
+        </div>
+
+        <div class="info-item">
+          <span>Fokus Studi</span>
+          <strong>Fullstack Web Development</strong>
+        </div>
+
+        <div class="info-item">
+          <span>Program</span>
+          <strong>EKSIS 2026</strong>
+        </div>
+
+        <div class="info-item">
+          <span>Bidang Ketertarikan</span>
+          <strong>Web & Cloud Database</strong>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= SKILLS ================= -->
+
+<section id="skills" class="section-alt">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-number">02 / MY EXPERTISE</span>
+      <h2>Skills & Technologies</h2>
+      <p>
+        Teknologi dan tools yang saya pelajari
+        dalam proses pengembangan website.
+      </p>
+    </div>
+
+
+    <div class="skills-container">
+
+      <article class="skill-row">
+
+        <div class="skill-icon">
+          <i class="fa-solid fa-laptop-code"></i>
+        </div>
+
+        <div class="skill-content">
+
+          <h3>Frontend Development</h3>
+
+          <p>
+            Membangun tampilan website yang responsif,
+            terstruktur, dan mudah digunakan.
+          </p>
+
+          <div class="skill-tags">
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+            <span class="tech-tag">Flexbox</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="skill-row">
+
+        <div class="skill-icon">
+          <i class="fa-solid fa-database"></i>
+        </div>
+
+        <div class="skill-content">
+
+          <h3>Backend & Database</h3>
+
+          <p>
+            Memahami pengelolaan data dan integrasi
+            database untuk mendukung aplikasi website.
+          </p>
+
+          <div class="skill-tags">
+            <span class="tech-tag">Supabase</span>
+            <span class="tech-tag">PostgreSQL</span>
+            <span class="tech-tag">REST API</span>
+          </div>
+
+        </div>
+
+      </article>
+
+
+      <article class="skill-row">
+
+        <div class="skill-icon">
+          <i class="fa-solid fa-gears"></i>
+        </div>
+
+        <div class="skill-content">
+
+          <h3>Tools & Workflow</h3>
+
+          <p>
+            Menggunakan berbagai tools untuk membantu
+            proses pengembangan dan publikasi website.
+          </p>
+
+          <div class="skill-tags">
+            <span class="tech-tag">Git</span>
+            <span class="tech-tag">GitHub</span>
+            <span class="tech-tag">Vercel</span>
+            <span class="tech-tag">VS Code</span>
+          </div>
+
+        </div>
+
+      </article>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= PROJECTS ================= -->
+
+<section id="projects">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-number">03 / PORTFOLIO</span>
+      <h2>Featured Projects</h2>
+      <p>
+        Beberapa proyek dan eksplorasi yang menjadi
+        bagian dari perjalanan belajar saya.
+      </p>
+    </div>
+
+
+    <div class="project-grid">
+
+
+      <article class="card project-card">
+
+        <div class="project-top">
+          <div class="project-icon">
+            <i class="fa-solid fa-globe"></i>
+          </div>
+
+          <span class="project-category">
+            EKSIS PROJECT
+          </span>
+        </div>
+
+        <h3>Personal Portfolio Website</h3>
+
+        <p>
+          Website portofolio pribadi dengan fitur
+          dark mode, formulir kontak, integrasi
+          Supabase, dan tampilan responsif.
+        </p>
+
+        <div class="project-tech">
+          <span class="tech-tag">HTML5</span>
+          <span class="tech-tag">CSS3</span>
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">Supabase</span>
+        </div>
+
+        <div class="project-footer">
+          <span>Personal Website</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </div>
+
+      </article>
+
+
+      <article class="card project-card">
+
+        <div class="project-top">
+          <div class="project-icon">
+            <i class="fa-solid fa-server"></i>
+          </div>
+
+          <span class="project-category">
+            SYSTEM DESIGN
+          </span>
+        </div>
+
+        <h3>Sistem Inventaris Lab Komputer</h3>
+
+        <p>
+          Konsep sistem informasi untuk pencatatan
+          aset perangkat keras, pengelompokan kondisi
+          perangkat, dan pemeliharaan berkala.
+        </p>
+
+        <div class="project-tech">
+          <span class="tech-tag">PostgreSQL</span>
+          <span class="tech-tag">Supabase</span>
+          <span class="tech-tag">Database Design</span>
+        </div>
+
+        <div class="project-footer">
+          <span>System Concept</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </div>
+
+      </article>
+
+
+      <article class="card project-card">
+
+        <div class="project-top">
+          <div class="project-icon">
+            <i class="fa-solid fa-calculator"></i>
+          </div>
+
+          <span class="project-category">
+            FRONTEND PROJECT
+          </span>
+        </div>
+
+        <h3>Kalkulator Perencanaan Studi</h3>
+
+        <p>
+          Aplikasi interaktif berbasis JavaScript
+          untuk membantu memperkirakan anggaran
+          semester dan kebutuhan perkuliahan.
+        </p>
+
+        <div class="project-tech">
+          <span class="tech-tag">JavaScript</span>
+          <span class="tech-tag">CSS</span>
+          <span class="tech-tag">HTML</span>
+        </div>
+
+        <div class="project-footer">
+          <span>Frontend Exploration</span>
+          <i class="fa-solid fa-arrow-up-right-from-square"></i>
+        </div>
+
+      </article>
+
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section id="contact" class="section-alt">
+
+  <div class="container">
+
+    <div class="section-heading">
+      <span class="section-number">04 / GET IN TOUCH</span>
+      <h2>Let's Work Together</h2>
+      <p>
+        Punya pertanyaan, ide, atau ingin berdiskusi?
+        Silakan kirimkan pesan melalui formulir berikut.
+      </p>
+    </div>
+
+
+    <div
+      id="contact-alert"
+      class="alert"
+      style="display:none"
+      role="alert"
+    >
+
+      <span id="contact-alert-text"></span>
+
+      <button
+        id="close-alert"
+        class="alert-close"
+        type="button"
+        aria-label="Tutup notifikasi"
+      >
+        &times;
+      </button>
+
+    </div>
+
+
+    <div class="grid-2">
+
+      <!-- FORM CONTACT -->
+
+      <div class="contact-form-wrapper">
+
+        <h3>Send Me a Message</h3>
+
+        <p>
+          Isi formulir di bawah ini untuk menghubungi saya.
+        </p>
+
+        <form id="contact-form" novalidate>
+
+          <div class="form-group">
+
+            <label for="name">
+              Nama Lengkap
+            </label>
+
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Masukkan nama lengkap"
+              maxlength="100"
+              required
+            >
+
+          </div>
+
+
+          <div class="form-group">
+
+            <label for="email">
+              Alamat Email
+            </label>
+
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="nama@email.com"
+              maxlength="100"
+              required
+            >
+
+          </div>
+
+
+          <div class="form-group">
+
+            <div class="message-label">
+
+              <label for="message">
+                Pesan
+              </label>
+
+              <span id="char-count">
+                0 / 1000
+              </span>
+
+            </div>
+
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Tuliskan pesan kamu..."
+              maxlength="1000"
+              required
+            ></textarea>
+
+          </div>
+
+
+          <button
+            type="submit"
+            id="submit-btn"
+            class="btn"
+          >
+            Send Message
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+        </form>
+
+      </div>
+
+
+      <!-- GUESTBOOK -->
+
+      <div id="guestbook">
+
+        <div class="guestbook-heading">
+
+          <div class="project-icon">
+            <i class="fa-regular fa-comments"></i>
+          </div>
+
+          <h3>Visitor Messages</h3>
+
+        </div>
+
+        <p>
+          Pesan terbaru dari pengunjung portfolio.
+          Alamat email ditampilkan secara terbatas
+          untuk menjaga privasi.
+        </p>
+
+        <div
+          class="message-list"
+          id="message-list"
+        >
+
+          <p style="font-style:italic">
+            Memuat pesan...
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="site-footer">
+
+  <div class="container">
+
+    <div class="footer-content">
+
+      <div class="footer-brand">
+
+        <a href="#hero" class="brand">
+          Nizma Aunillah
+        </a>
+
+        <p>
+          Building ideas into digital experiences.
+        </p>
+
+        <span>
+          © 2026 Nizma Aunillah. All Rights Reserved.
+        </span>
+
+      </div>
+
+
+      <div class="footer-links">
+
+        <a
+          href="https://github.com/username"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="GitHub"
+        >
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a
+          href="https://instagram.com/username"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+        >
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+
+        <a
+          href="https://wa.me/6281234567890"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="WhatsApp"
+        >
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+
+        <a href="#hero" class="back-to-top">
+          Back to Top
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+
+<!-- Supabase JavaScript Library -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<!-- JavaScript Portfolio -->
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

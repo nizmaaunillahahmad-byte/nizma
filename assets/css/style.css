@@ -1,0 +1,1006 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* =================================
+   1. BABY PINK THEME
+================================= */
+
+/* LIGHT MODE */
+:root {
+  --bg: #fff5f8;
+  --surface: #ffeaf0;
+  --text: #563746;
+  --muted: #987887;
+  --accent: #e9a8bd;
+  --accent-hover: #d987a5;
+  --accent-text: #4d2d3b;
+  --border: #f1d2de;
+  --radius: 14px;
+  --shadow: 0 18px 50px rgba(190, 116, 145, .12);
+}
+
+/* DARK MODE */
+[data-theme="dark"] {
+  --bg: #211821;
+  --surface: #30232f;
+  --text: #f9edf2;
+  --muted: #c5a8b6;
+  --accent: #d98eae;
+  --accent-hover: #edb2c9;
+  --accent-text: #321e2a;
+  --border: #503849;
+  --shadow: 0 18px 50px rgba(0, 0, 0, .28);
+}
+
+/* =================================
+   2. RESET
+================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  font-family: "DM Sans", sans-serif;
+  line-height: 1.7;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  transition: background .25s ease, color .25s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: min(100% - 48px, 1120px);
+  margin: auto;
+}
+
+/* =================================
+   3. TYPOGRAPHY
+================================= */
+
+h1, h2, h3, .brand {
+  font-family: "Manrope", sans-serif;
+  color: var(--text);
+}
+
+h1 {
+  font-size: clamp(2.7rem, 6vw, 5rem);
+  font-weight: 800;
+  letter-spacing: -.065em;
+  line-height: 1.08;
+  margin-bottom: 1.4rem;
+}
+
+h2 {
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-weight: 800;
+  letter-spacing: -.045em;
+  margin-bottom: 2rem;
+}
+
+h2::after {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  background: var(--accent);
+  margin-top: 14px;
+  border-radius: 20px;
+}
+
+h3 {
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+p {
+  color: var(--muted);
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+section {
+  padding: 6rem 0;
+}
+
+/* =================================
+   4. NAVIGATION
+================================= */
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(16px);
+}
+
+.navbar {
+  min-height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.brand {
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.brand::before {
+  content: "";
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  color: var(--muted);
+  font-size: .9rem;
+  font-weight: 600;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: .65rem;
+}
+
+.theme-toggle-btn,
+.mobile-toggle {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text);
+  cursor: pointer;
+  transition: .2s;
+}
+
+.theme-toggle-btn:hover,
+.mobile-toggle:hover {
+  background: var(--border);
+}
+
+.mobile-toggle {
+  display: none;
+  font-size: 1.15rem;
+}
+
+/* =================================
+   5. HERO SECTION
+================================= */
+
+#hero {
+  min-height: calc(100vh - 78px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 7rem 0;
+}
+
+#hero::before {
+  content: "";
+  position: absolute;
+  width: 480px;
+  height: 480px;
+  right: -170px;
+  top: 5%;
+  border-radius: 50%;
+  background: var(--surface);
+  opacity: .7;
+}
+
+#hero .container {
+  position: relative;
+  z-index: 1;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1.2fr .8fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.hero-content p {
+  max-width: 570px;
+  font-size: 1.12rem;
+  line-height: 1.85;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.hero-image {
+  display: flex;
+  justify-content: center;
+}
+
+.portrait-img {
+  width: min(100%, 350px);
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  border-radius: 180px 180px 18px 18px;
+  border: 8px solid var(--surface);
+  box-shadow: var(--shadow);
+  background: var(--surface);
+}
+
+/* =================================
+   6. BUTTON
+================================= */
+
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 50px;
+  padding: .8rem 1.5rem;
+  border: 1px solid var(--accent);
+  border-radius: 7px;
+  background: var(--accent);
+  color: var(--accent-text);
+  font-weight: 700;
+  cursor: pointer;
+  transition: .2s ease;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(190, 116, 145, .20);
+}
+
+.btn-link {
+  color: var(--text);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.btn-link:hover {
+  color: var(--accent);
+}
+
+/* =================================
+   7. ABOUT
+================================= */
+
+#about .grid-2 {
+  grid-template-columns: 1.15fr .85fr;
+  gap: 5rem;
+  align-items: start;
+}
+
+#about .grid-2 > div:first-child p {
+  font-size: 1.04rem;
+  line-height: 1.9;
+}
+
+#about .grid-2 > div:last-child {
+  padding: 1.8rem 2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+#about .grid-2 > div:last-child > div {
+  padding: .85rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+#about .grid-2 > div:last-child > div:last-child {
+  border: none;
+}
+
+#about .grid-2 > div:last-child strong {
+  display: block;
+  color: var(--muted) !important;
+  font-size: .72rem !important;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+#about .grid-2 > div:last-child span {
+  color: var(--text);
+  font-size: 1rem !important;
+  font-weight: 700 !important;
+}
+
+/* =================================
+   8. SKILLS
+================================= */
+
+.section-alt {
+  background: var(--surface);
+}
+
+#skills .skill-row {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 2rem;
+  align-items: start;
+  padding: 1.5rem 1.6rem;
+  margin-bottom: 1rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+  transition: .2s ease;
+}
+
+#skills .skill-row:hover {
+  transform: translateX(5px);
+  border-color: var(--accent);
+}
+
+.skill-row strong {
+  font-family: "Manrope", sans-serif;
+  font-size: 1rem;
+  font-weight: 800;
+}
+
+.skill-row span {
+  color: var(--muted);
+}
+
+/* =================================
+   9. PROJECT
+================================= */
+
+#projects > .container > div:last-child {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  min-height: 245px;
+  padding: 1.8rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  transition: .25s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent);
+  box-shadow: var(--shadow);
+}
+
+.card > div:first-child {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: .6rem;
+  margin-bottom: 1rem !important;
+}
+
+.card h3 {
+  font-size: 1.15rem;
+}
+
+.card > div:first-child span {
+  padding: .25rem .65rem;
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--muted) !important;
+  font-size: .72rem !important;
+  font-weight: 700 !important;
+}
+
+.card p {
+  font-size: .93rem;
+  line-height: 1.75;
+}
+
+.card > div:last-child {
+  margin-top: auto !important;
+  padding-top: .8rem;
+}
+
+.tech-tag {
+  display: inline-block;
+  padding: .3rem .65rem;
+  margin: .2rem .25rem .15rem 0;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--bg);
+  color: var(--accent);
+  font-size: .72rem;
+  font-weight: 700;
+}
+
+/* =================================
+   10. CONTACT FORM
+================================= */
+
+#contact .grid-2 {
+  grid-template-columns: 1fr .9fr;
+  gap: 4rem;
+  align-items: start;
+}
+
+.form-group {
+  margin-bottom: 1.2rem;
+}
+
+label {
+  display: block;
+  margin-bottom: .45rem;
+  color: var(--text);
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: .9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 .95rem "DM Sans", sans-serif;
+  transition: .2s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(217, 142, 174, .20);
+}
+
+textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+#contact-form .btn {
+  width: 100%;
+}
+
+.alert {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.2rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.alert-close {
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+#guestbook {
+  padding: 1.6rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--bg);
+}
+
+.message-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-height: 480px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+
+.message-list > * {
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: var(--surface);
+}
+
+/* =================================
+   11. FOOTER
+================================= */
+
+footer {
+  padding: 2.5rem 0;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: .88rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer-content strong {
+  color: var(--text);
+  font-family: "Manrope", sans-serif;
+  margin-right: .5rem;
+}
+
+.footer-links {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+}
+
+.footer-links a:hover {
+  color: var(--accent);
+}
+
+/* =================================
+   12. RESPONSIVE TABLET
+================================= */
+
+@media (max-width: 900px) {
+  .grid-2,
+  #about .grid-2,
+  #contact .grid-2 {
+    gap: 3rem;
+  }
+
+  .nav-links {
+    gap: 1.1rem;
+  }
+
+  #projects > .container > div:last-child {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* =================================
+   13. RESPONSIVE MOBILE
+================================= */
+
+@media (max-width: 768px) {
+  .container {
+    width: min(100% - 36px, 600px);
+  }
+
+  section {
+    padding: 4.5rem 0;
+  }
+
+  .navbar {
+    min-height: 68px;
+  }
+
+  .mobile-toggle {
+    display: grid;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 68px;
+    left: 0;
+    width: 100%;
+    padding: 1.2rem 24px 1.5rem;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    background: var(--bg);
+    border-bottom: 1px solid var(--border);
+    box-shadow: var(--shadow);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  #hero {
+    min-height: auto;
+    padding: 5rem 0 4rem;
+  }
+
+  .grid-2,
+  #about .grid-2,
+  #contact .grid-2 {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .hero-image {
+    justify-content: flex-start;
+  }
+
+  .portrait-img {
+    width: 210px;
+    max-width: 60%;
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border-width: 5px;
+  }
+
+  h1 {
+    font-size: clamp(2.5rem, 12vw, 4rem);
+  }
+
+  #skills .skill-row {
+    grid-template-columns: 1fr;
+    gap: .45rem;
+    padding: 1.2rem;
+  }
+
+  #projects > .container > div:last-child {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    min-height: auto;
+  }
+
+  .footer-content {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1.2rem;
+  }
+}
+
+/* =================================
+   14. SMALL MOBILE
+================================= */
+
+@media (max-width: 420px) {
+  .container {
+    width: min(100% - 30px, 390px);
+  }
+
+  .hero-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}
+
+
+/* ==========================================
+   VISITOR MESSAGES - BABY PINK DESIGN
+========================================== */
+
+.visitor-messages {
+    position: relative;
+    padding: 32px;
+    border-radius: 24px;
+    background: linear-gradient(
+        145deg,
+        #fff8fa,
+        #ffeaf1
+    );
+    border: 1px solid #f5d5e0;
+    box-shadow: 0 12px 35px rgba(190, 105, 139, 0.09);
+    overflow: hidden;
+}
+
+/* Dekorasi sudut */
+.visitor-messages::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: rgba(244, 182, 204, 0.16);
+    top: -75px;
+    right: -50px;
+    pointer-events: none;
+}
+
+.visitor-heading {
+    position: relative;
+    margin-bottom: 24px;
+}
+
+.visitor-heading > i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: #f9dce7;
+    color: #bd6689;
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.visitor-heading h3 {
+    color: #543447;
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.visitor-heading p {
+    color: #967b88;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* Daftar pesan */
+.message-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+/* Kartu pesan */
+.message-card {
+    position: relative;
+    background: rgba(255, 255, 255, 0.88);
+    border: 1px solid #f4dce5;
+    border-radius: 18px;
+    padding: 20px;
+    box-shadow: 0 5px 18px rgba(174, 105, 132, 0.06);
+    transition: all 0.3s ease;
+    animation: messageAppear 0.45s ease both;
+}
+
+.message-card:hover {
+    transform: translateY(-4px);
+    border-color: #e8a9c1;
+    box-shadow: 0 12px 25px rgba(174, 105, 132, 0.12);
+}
+
+/* Header kartu */
+.message-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 17px;
+}
+
+.message-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+/* Avatar */
+.message-avatar {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: linear-gradient(
+        135deg,
+        #f7bfd3,
+        #e9a0bc
+    );
+    color: #793c58;
+    font-size: 18px;
+    font-weight: 700;
+    box-shadow: 0 4px 10px rgba(201, 115, 150, 0.18);
+}
+
+/* Nama pengunjung */
+.message-user h3 {
+    color: #57384a;
+    font-size: 15px;
+    font-weight: 700;
+    margin: 0 0 4px;
+}
+
+.message-user span {
+    color: #a18895;
+    font-size: 12px;
+}
+
+/* Waktu pesan */
+.message-header time {
+    color: #a18895;
+    font-size: 11px;
+    text-align: right;
+    white-space: nowrap;
+}
+
+/* Isi pesan */
+.message-content {
+    color: #725765;
+    font-size: 14px;
+    line-height: 1.8;
+    padding: 15px;
+    margin: 0;
+    border-radius: 12px;
+    background: #fff5f8;
+    overflow-wrap: anywhere;
+}
+
+/* Pesan kosong */
+.empty-message {
+    padding: 28px 20px;
+    text-align: center;
+    background: #fff7fa;
+    border: 1px dashed #e9b6c9;
+    border-radius: 16px;
+}
+
+.empty-message p {
+    color: #75445b;
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.empty-message span {
+    color: #a18895;
+    font-size: 13px;
+}
+
+/* Animasi */
+@keyframes messageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   DARK MODE
+========================================== */
+
+[data-theme="dark"] .visitor-messages {
+    background: linear-gradient(
+        145deg,
+        #30232c,
+        #3a2733
+    );
+    border-color: #573746;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15);
+}
+
+[data-theme="dark"] .visitor-heading h3 {
+    color: #f8dce8;
+}
+
+[data-theme="dark"] .visitor-heading p {
+    color: #c5a7b6;
+}
+
+[data-theme="dark"] .visitor-heading > i {
+    background: #503443;
+    color: #f0aeca;
+}
+
+[data-theme="dark"] .message-card {
+    background: #392a34;
+    border-color: #59404e;
+}
+
+[data-theme="dark"] .message-card:hover {
+    border-color: #b66e8e;
+}
+
+[data-theme="dark"] .message-user h3 {
+    color: #f8e5ed;
+}
+
+[data-theme="dark"] .message-user span,
+[data-theme="dark"] .message-header time {
+    color: #c2a4b3;
+}
+
+[data-theme="dark"] .message-content {
+    color: #ead5df;
+    background: #493440;
+}
+
+[data-theme="dark"] .empty-message {
+    background: #392a34;
+    border-color: #80516a;
+}
+
+[data-theme="dark"] .empty-message p {
+    color: #f6dce7;
+}
+
+[data-theme="dark"] .empty-message span {
+    color: #c5a7b6;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+    .visitor-messages {
+        padding: 22px 16px;
+        border-radius: 18px;
+    }
+
+    .message-card {
+        padding: 16px;
+    }
+
+    .message-header {
+        align-items: flex-start;
+    }
+
+    .message-header time {
+        font-size: 10px;
+        white-space: normal;
+    }
+
+    .message-content {
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 420px) {
+    .message-header {
+        flex-direction: column;
+    }
+
+    .message-header time {
+        padding-left: 56px;
+        text-align: left;
+    }
+}
